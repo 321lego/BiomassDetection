@@ -28,7 +28,7 @@ body {
 
 .sidebar { margin-top: 1rem; padding: 1rem; background: #1d2a24; border-radius: 8px; } /* Abgerundete Ecken */
 .sidebar a { display: block; margin: 0.5rem 0; color: inherit; text-decoration: none; }
-.sidebar a[aria-current="page"] { font-weight: bold; }
+.sidebar a[aria-current="page"] { color: #7bc8a3; font-weight: bold; }
 main { max-width: 1000px; padding: 2rem; }
 main p { line-height: 1.6; }
 .eyebrow { font-size: 0.85rem; font-weight: bold; }
