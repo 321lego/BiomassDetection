@@ -7,71 +7,27 @@
     <title>BiomassDetection</title>
     <link rel="stylesheet" href="css/style.css">
   </head>
-  <body>
-    <header class="site-header">
-      <p class="brand">Biomass<span>Detection</span></p>
-      <div class="header-actions">
-        <span class="header-label">Projektübersicht</span>
-        <button class="theme-toggle" type="button" aria-pressed="false">
-          Darkmode
-        </button>
-      </div>
-    </header>
+  <body data-page="overview">
+    <main id="uebersicht">
+      <p class="eyebrow">Bioglow · Gewässerüberwachung</p>
+      <h1>Übersicht</h1>
+      <p class="intro">
+        BiomassDetection ist ein Projekt zur Erkennung hoher Biomassewerte in
+        kleinen Gewässern. Diese Seite gibt eine kurze Einleitung zum Projekt.
+      </p>
 
-    <div class="page-layout">
-      <!-- ===== SEITENLEISTE / HAUPTMENÜ: Ab hier beginnt die Navigation ===== -->
-      <aside class="sidebar" aria-label="Seitenleiste">
-        <p class="sidebar-title">Hauptmenü</p>
-        <nav class="main-menu" aria-label="Hauptmenü">
-          <ul class="menu-tree">
-            <li>
-              <a href="index.html" aria-current="page">Übersicht</a>
-            </li>
-            <li>
-              <details class="menu-folder">
-                <summary>Walkthrough</summary>
-                <ul class="submenu">
-                  <li><a href="walkthrough/projekt.html">Projekt kennenlernen</a></li>
-                </ul>
-              </details>
-            </li>
-            <li>
-              <details class="menu-folder">
-                <summary>DIY</summary>
-                <ul class="submenu">
-                  <li><a href="diy/sensor.html">Sensor</a></li>
-                  <li><a href="diy/boje.html">Boje</a></li>
-                </ul>
-              </details>
-            </li>
-          </ul>
-        </nav>
-      </aside>
-      <!-- ===== SEITENLEISTE / HAUPTMENÜ: Hier endet die Navigation ===== -->
+      <h2>Willkommen</h2>
+      <p>
+        Im Walkthrough erklären wir das Projekt. Im DIY-Bereich findest du
+        Schritt-für-Schritt-Anleitungen für Sensor und Boje.
+      </p>
 
-      <main id="uebersicht">
-        <p class="eyebrow">Bioglow · Gewässerüberwachung</p>
-        <h1>Übersicht</h1>
-        <p class="intro">
-          BiomassDetection ist ein Projekt zur Erkennung hoher Biomassewerte in
-          kleinen Gewässern. Diese Seite gibt eine kurze Einleitung zum Projekt.
-        </p>
-
-        <section class="content-panel" aria-labelledby="welcome-title">
-          <h2 id="welcome-title">Willkommen</h2>
-          <p>
-            Im Walkthrough erklären wir das Projekt. Im DIY-Bereich findest du
-            Schritt-für-Schritt-Anleitungen für Sensor und Boje.
-          </p>
-        </section>
-        <section class="content-panel" aria-labelledby="projektziel-title">
-          <h2 id="projektziel-title">Projektziel</h2>
-          <p>
-            Ziel dieses Projektes ist es, eine kostengünstige und einfach zu implementierende Lösung zur Erkennung von hohen Biomassewerten in kleinen Gewässern zu entwickeln. Dies soll durch den Einsatz von Sensoren und einer Boje erreicht werden, die kontinuierlich Daten sammeln und analysieren.
-          </p>
-        </section>
-      </main>
-    </div>
-    <script src="js/theme.js" defer></script>
+      <h2>Projektziel</h2>
+      <p>
+        Ziel dieses Projektes ist es, eine kostengünstige und einfach zu implementierende Lösung zur Erkennung von hohen Biomassewerten in kleinen Gewässern zu entwickeln.
+        Dies soll durch den Einsatz von Sensoren und einer Boje erreicht werden, die kontinuierlich Daten sammeln und analysieren.
+      </p>
+    </main>
+    <script type="module" src="js/layout.js"></script>
   </body>
 </html>
