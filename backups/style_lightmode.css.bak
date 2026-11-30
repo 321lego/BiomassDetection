@@ -1,0 +1,45 @@
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0;
+  font: 16px/1.6 Georgia, "Times New Roman", serif;
+  color: #18332b;
+  background: #f4f7f5;
+}
+
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  background: #fff;
+  border-radius: 8px; /* Abgerundete Ecken */
+}
+
+.brand { color: inherit; font-weight: bold; text-decoration: none; }
+.brand span,
+.eyebrow { color: #318464; }
+
+.page-layout {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 220px 1fr;
+}
+
+.sidebar { margin-top: 1rem; padding: 1rem; background: #fff; border-radius: 8px; } /* Abgerundete Ecken */
+.sidebar a { display: block; margin: 0.5rem 0; color: inherit; text-decoration: none; }
+.sidebar a[aria-current="page"] { font-weight: bold; }
+main { max-width: 1000px; padding: 2rem; }
+main p { line-height: 1.6; }
+.eyebrow { font-size: 0.85rem; font-weight: bold; }
+.intro { max-width: 65ch; }
+
+/* Schatten für Header und Sidebar */
+.site-header,
+.sidebar {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* Links unter den Gruppenüberschriften einrücken */
+.sidebar h3 { margin: 1.25rem 0 0.5rem; }
+.sidebar .menu-link { margin-left: 1rem; }

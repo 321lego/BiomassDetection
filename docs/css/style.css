@@ -3,22 +3,22 @@ body {
   flex-direction: column;
   min-height: 100vh;
   margin: 0;
-  font: 16px Arial, sans-serif;
-  color: #18332b;
-  background: #f4f7f5;
+  font: 16px/1.6 Georgia, "Times New Roman", serif;
+  color: #e4eee8;
+  background: #121b17;
 }
 
 .site-header {
   display: flex;
   justify-content: space-between;
   padding: 1rem 2rem;
-  background: #fff;
+  background: #1d2a24;
   border-radius: 8px; /* Abgerundete Ecken */
 }
 
 .brand { color: inherit; font-weight: bold; text-decoration: none; }
 .brand span,
-.eyebrow { color: #318464; }
+.eyebrow { color: #7bc8a3; }
 
 .page-layout {
   flex: 1;
@@ -26,7 +26,7 @@ body {
   grid-template-columns: 220px 1fr;
 }
 
-.sidebar { margin-top: 1rem; padding: 1rem; background: #fff; border-radius: 8px; } /* Abgerundete Ecken */
+.sidebar { margin-top: 1rem; padding: 1rem; background: #1d2a24; border-radius: 8px; } /* Abgerundete Ecken */
 .sidebar a { display: block; margin: 0.5rem 0; color: inherit; text-decoration: none; }
 .sidebar a[aria-current="page"] { font-weight: bold; }
 main { max-width: 1000px; padding: 2rem; }
@@ -37,7 +37,7 @@ main p { line-height: 1.6; }
 /* Schatten für Header und Sidebar */
 .site-header,
 .sidebar {
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.28);
 }
 
 /* Links unter den Gruppenüberschriften einrücken */
