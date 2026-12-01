@@ -1,0 +1,15 @@
+/* Design for claudes Guide HTML for the floating platforms*/
+.schritt { display: flex; flex-wrap: wrap; gap: 1rem; margin: 1.2rem 0; }
+.schritt-text { flex: 1 1 280px; }
+.schritt-bilder { flex: 1 1 240px; max-width: 340px; }
+.schritt-bilder img { width: 100%; display: block; }
+.schritt-bilder figure { margin: 0 0 .6rem; }
+
+/* copilot made this box around the loaded html*/
+.buoy-guide {
+  margin-top: 1.5rem;
+  padding: 1.5rem;
+  border: 1px solid #7bc8a3;
+  border-radius: 12px;
+  background: #1d2a24;
+}
