@@ -1,3 +1,5 @@
+// Created by GitHub Copilot
+
 const pageLabels = {
   overview: "Projektübersicht",
   project: "Walkthrough",
@@ -42,3 +44,14 @@ for (const link of template.content.querySelectorAll("a[href]")) {
 
 contentSlot.replaceWith(pageContent);
 document.body.prepend(template.content);
+
+const sidebar = document.querySelector(".sidebar");
+const toggleButton = document.querySelector("#toggle-btn");
+
+if (!sidebar || !toggleButton) {
+  throw new Error("Sidebar oder Toggle-Button fehlt.");
+}
+
+toggleButton.addEventListener("click", () => {
+  sidebar.classList.toggle("collapsed");
+});
