@@ -1,15 +1,109 @@
-/* Design for claudes Guide HTML for the floating platforms*/
-.schritt { display: flex; flex-wrap: wrap; gap: 1rem; margin: 1.2rem 0; }
-.schritt-text { flex: 1 1 280px; }
-.schritt-bilder { flex: 1 1 240px; max-width: 340px; }
-.schritt-bilder img { width: 100%; display: block; }
-.schritt-bilder figure { margin: 0 0 .6rem; }
+/*
+  Design für Claudes HTML der Schwimmplattform-Anleitung.
+  Layout für den Guide überarbeitet von Copilot SDK in VS Code (KI-generierte Änderungen).
+*/
+/* Copilot SDK in VS Code: Schritt-Karten und responsives Bilderraster */
+.schritt {
+  display: grid;
+  grid-template-columns: minmax(280px, 0.9fr) minmax(300px, 1.1fr);
+  align-items: start;
+  gap: clamp(1rem, 2vw, 2rem);
+  margin: 1.25rem 0;
+  padding: 1.25rem;
+  background: #26362e;
+  border: 1px solid rgba(123, 200, 163, 0.24);
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+}
 
-/* copilot made this box around the loaded html*/
+.schritt-text {
+  min-width: 0;
+}
+
+.schritt-text h3 {
+  margin-top: 0;
+  color: #b8dfcc;
+}
+
+.schritt-text ul {
+  margin-bottom: 0;
+  padding-left: 1.25rem;
+}
+
+.schritt-bilder {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+  align-items: start;
+  gap: 0.75rem;
+  min-width: 0;
+}
+
+.schritt-bilder img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  display: block;
+  object-fit: cover;
+  border-radius: 8px 8px 0 0;
+  background: #121b17;
+}
+
+.schritt-bilder figure {
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid rgba(123, 200, 163, 0.28);
+  border-radius: 8px;
+  background: #1d2a24;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+}
+
+.schritt-bilder figcaption {
+  padding: 0.55rem 0.75rem 0.65rem;
+  color: #dce9e2;
+  font-size: 0.88rem;
+  line-height: 1.35;
+  text-align: center;
+}
+
+/* Copilot SDK in VS Code: Abschnittsüberschriften optisch vom Inhalt trennen */
+.buoy-guide h2 {
+  margin-top: 2.25rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid rgba(123, 200, 163, 0.35);
+}
+
+/*
+  Rahmen um den geladenen Anleitungstext.
+  Ursprünglich hinzugefügt von Copilot SDK in VS Code (KI-generierte Änderung).
+*/
 .buoy-guide {
   margin-top: 1.5rem;
   padding: 1.5rem;
   border: 1px solid #7bc8a3;
   border-radius: 12px;
   background: #1d2a24;
+}
+
+/* Copilot SDK in VS Code: responsive Anpassungen für Tablet und Smartphone */
+@media (max-width: 900px) {
+  .schritt {
+    grid-template-columns: 1fr;
+  }
+
+  .schritt-bilder {
+    width: 100%;
+  }
+}
+
+@media (max-width: 520px) {
+  .buoy-guide {
+    padding: 0.75rem;
+  }
+
+  .schritt {
+    padding: 0.9rem;
+  }
+
+  .schritt-bilder {
+    grid-template-columns: 1fr;
+  }
 }
