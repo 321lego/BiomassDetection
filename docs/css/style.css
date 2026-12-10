@@ -25,9 +25,11 @@ body {
 
 /* Zweispaltiger Seitenbereich: Navigation links, Inhalt rechts */
 .page-layout {
+  --layout-transition-duration: 250ms;
   flex: 1;
   display: grid;
   grid-template-columns: 220px 1fr;
+  transition: grid-template-columns var(--layout-transition-duration) ease-in-out;
 }
 
 .page-layout:has(.sidebar.collapsed) {
@@ -42,11 +44,12 @@ body {
   border-radius: 8px; /* Abgerundete Ecken */ 
   box-sizing: border-box;
 }
-.sidebar.collapsed {
-  width: 64px;
+.sidebar > :not(.toggle-btn) {
+  transition: visibility 0s linear var(--layout-transition-duration);
 }
 .sidebar.collapsed > :not(.toggle-btn) {
-  display: none;
+  visibility: hidden;
+  transition-delay: 0s;
 }
 
 /* Knopf um die Seitenleiste umzuschalten */
