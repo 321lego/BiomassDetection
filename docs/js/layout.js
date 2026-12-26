@@ -54,4 +54,6 @@ if (!sidebar || !toggleButton) {
 
 toggleButton.addEventListener("click", () => {
   sidebar.classList.toggle("collapsed");
+  const isCollapsed = sidebar.classList.contains("collapsed");
+  toggleButton.setAttribute("aria-label", isCollapsed ? "Sidebar ausklappen" : "Sidebar einklappen");
 });
