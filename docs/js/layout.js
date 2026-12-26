@@ -5,6 +5,7 @@ const pageLabels = {
   project: "Walkthrough",
   sensor: "DIY · Sensor",
   buoy: "DIY · Boje",
+  credits: "Anmerkungen und Danksagungen"
 };
 
 const currentPage = document.body.dataset.page;
